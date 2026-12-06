@@ -1,0 +1,8 @@
+# Extends the default gitleaks ruleset.
+# No allowlist entries: the initial review of the working tree and full
+# history found no secrets and no false positives. Add entries here only for
+# confirmed false positives, each with a comment explaining why.
+title = "gitleaks config"
+
+[extend]
+useDefault = true
